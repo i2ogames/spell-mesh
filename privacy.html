@@ -5,68 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Spell Mesh Crossword Block</title>
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      color: #222;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 40px 20px;
-      background-color: #f9fafb;
-    }
-    .card {
-      background: #ffffff;
-      padding: 36px;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-    }
-    h1 { margin-top: 0; color: #111; }
-    h2 { color: #1f2937; margin-top: 24px; font-size: 1.25rem; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #222; max-width: 780px; margin: 0 auto; padding: 30px 20px; background: #f8f9fa; }
+    .box { background: #fff; padding: 32px; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 26px; font-size: 1.2rem; color: #1a202c; }
     ul { padding-left: 20px; }
     li { margin-bottom: 8px; }
-    a { color: #2563eb; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .back { display: inline-block; margin-bottom: 20px; font-size: 0.95rem; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <a class="back" href="index.html">&larr; Back to Home</a>
-    <h1>Privacy Policy</h1>
-    <p><strong>Effective Date:</strong> December 10, 2026</p>
-    <p><strong>i2o Games</strong> ("we," "our," or "us") built <strong>Spell Mesh: Crossword Block</strong> ("the Game") as an ad-supported game with optional in-app purchases. This Privacy Policy explains how information is collected, used, and shared when you play the Game.</p>
+  <div class="box">
+    <p><a href="index.html">&larr; Return to Homepage</a></p>
+    <h1>Privacy Policy for Spell Mesh: Crossword Block</h1>
+    <p><strong>Last Updated:</strong> December 10, 2026</p>
+    <p>This Privacy Policy describes how <strong>i2o Games</strong> collects, uses, stores, and protects user information in the Android mobile application <strong>Spell Mesh: Crossword Block</strong>.</p>
 
-    <h2>1. Information We Collect and Use</h2>
-    <p>To provide gameplay features, cloud backups, analytics, and advertisements, the Game and its third-party SDKs may collect and process:</p>
+    <h2>1. Google User Data &amp; Cloud Save (drive.appdata)</h2>
+    <p>When you voluntarily sign in with Google Play Games Services, the application requests access to your Play Games profile ID and the restricted Google Drive Application Data folder (<code>drive.appdata</code>).</p>
     <ul>
-      <li><strong>Google Play Games Services &amp; Cloud Save (<code>drive.appdata</code>):</strong> If you sign in with Google Play Games, the Game accesses your Play Games profile ID and stores your game progress in your private Google Drive app data folder (<code>drive.appdata</code>) so you can restore progress across devices. We cannot view or access any other files in your Google Drive.</li>
-      <li><strong>App Activity &amp; Diagnostics:</strong> Gameplay events (such as level completions and session starts), crash logs, and performance diagnostics are collected to improve game stability and balance.</li>
-      <li><strong>Approximate Location &amp; Device Identifiers:</strong> Advertising and analytics partners may collect approximate location (derived from IP address) and device advertising IDs to serve relevant ads and measure ad performance.</li>
-      <li><strong>Purchase History:</strong> In-app purchases are processed securely through Google Play Billing. We do not collect or store your credit card or payment details.</li>
+      <li><strong>Purpose of Access:</strong> This permission is used exclusively to back up, synchronize, and restore your local game progress—including unlocked stages, rank tiers, and user settings—across your Android devices.</li>
+      <li><strong>Strict Scope Isolation:</strong> The app only reads and writes its own hidden save file inside the isolated <code>drive.appdata</code> container. It cannot view, access, modify, or delete any personal files, documents, or folders in your Google Drive.</li>
+      <li><strong>No Sale or Ad Use of Google Data:</strong> Google user data obtained via Play Games Services is never sold, rented, or shared with advertising networks or data brokers.</li>
     </ul>
 
-    <h2>2. Third-Party Services</h2>
-    <p>The Game uses trusted third-party services that may collect information used to identify your device in accordance with their own privacy policies:</p>
+    <h2>2. Other Information Collected</h2>
+    <p>To operate advertisements, measure performance, and fix bugs, our integrated SDKs may automatically collect:</p>
+    <ul>
+      <li><strong>Device &amp; Network Data:</strong> Device model, Android OS version, language settings, IP address, and approximate city/country location.</li>
+      <li><strong>Identifiers:</strong> Android Advertising ID (AAID) and app instance identifiers.</li>
+      <li><strong>Gameplay &amp; Crash Logs:</strong> Session duration, level progression events, error stack traces, and diagnostic metrics.</li>
+      <li><strong>Transaction Records:</strong> Purchase confirmations and product IDs handled via Google Play Billing. We never receive or store credit card or banking information.</li>
+    </ul>
+
+    <h2>3. Third-Party SDKs &amp; Partners</h2>
+    <p>The game relies on the following third-party providers, each governed by its own privacy terms:</p>
     <ul>
       <li>Google Play Services &amp; Google Play Games Services</li>
-      <li>Google AdMob (Advertising)</li>
-      <li>Google Analytics for Firebase (Analytics &amp; Crash Reporting)</li>
+      <li>Google AdMob (In-game advertisements)</li>
+      <li>Google Analytics for Firebase &amp; Firebase Crashlytics (Usage analytics and stability monitoring)</li>
     </ul>
 
-    <h2>3. Data Security &amp; Retention</h2>
-    <p>All data transmitted between the Game and third-party servers is encrypted in transit using HTTPS/TLS. Cloud Save data remains in your Google Play Games / Google Drive app folder until you delete it through your Google account settings.</p>
+    <h2>4. Data Retention, Security &amp; Encryption</h2>
+    <p>All network communications between the game and backend services are encrypted in transit using TLS/HTTPS. Cloud save files remain stored in your Google Play Games account until you remove them.</p>
 
-    <h2>4. Data Deletion Requests</h2>
-    <p>You can delete your Cloud Save data anytime via <strong>Google Play Games &gt; Settings &gt; Delete Play Games account &amp; data</strong>, or request assistance with data deletion by emailing us at <a href="mailto:i2ogames.official@gmail.com">i2ogames.official@gmail.com</a>.</p>
+    <h2>5. Your Privacy Rights &amp; Data Deletion (GDPR / CCPA)</h2>
+    <ul>
+      <li><strong>Opt Out of Personalized Ads:</strong> You can reset or delete your Advertising ID anytime inside your Android device under <em>Settings &gt; Google &gt; Ads</em>.</li>
+      <li><strong>Delete Cloud Save Data:</strong> You can permanently erase saved game data via <em>Google Play Games &gt; Settings &gt; Delete Play Games account &amp; data</em>.</li>
+      <li><strong>Access &amp; Deletion Requests:</strong> Regardless of your region, you may request access to or deletion of your data by emailing us directly.</li>
+    </ul>
 
-    <h2>5. Children's Privacy</h2>
-    <p>We do not knowingly collect personally identifiable information from children under the age of 13. If you believe a child has provided personal data through the Game, please contact us so we can take appropriate action.</p>
+    <h2>6. Children's Privacy</h2>
+    <p>This game is not directed toward children under 13, and we do not knowingly collect personal data from children. Contact us immediately if you believe a child has submitted personal details.</p>
 
-    <h2>6. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
-
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, contact <strong>i2o Games</strong> at:<br>
+    <h2>7. Contact Information</h2>
+    <p>For privacy questions or data deletion requests, contact <strong>i2o Games</strong> at:<br>
     Email: <a href="mailto:i2ogames.official@gmail.com">i2ogames.official@gmail.com</a></p>
   </div>
 </body>
